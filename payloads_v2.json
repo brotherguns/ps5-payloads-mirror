@@ -4,16 +4,29 @@
   "payloads": [
     {
       "name": "ps5upload",
-      "filename": "ps5upload_v13.0.9.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.9.elf",
+      "filename": "ps5upload_v13.0.16.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.16.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.9/ps5upload-13.0.9.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-11-30",
-      "version": "v13.0.9",
+      "last_update": "2026-12-01",
+      "version": "v13.0.16",
       "category": "Networking & Servers",
-      "checksum": "e8c9ad42e763639a7b53b1c3ae3f55f5bbe041a03ecd0e2c9d0c935be01c434c",
+      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+    },
+    {
+      "name": "pldmgr",
+      "filename": "pldmgr_v0.6.5.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf",
+      "source": "https://github.com/itsPLK/pldmgr/releases",
+      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.5/pldmgr_v0.6.5.elf",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "last_update": "2026-11-30",
+      "version": "v0.6.5",
+      "category": "Utilities & Tools",
+      "checksum": "f1ae270dd4dfafba1a8f186f8437d0c0821fa4eaf9a91ddd25846a9da498102d",
+      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
       "name": "ps5-dump-forge",
@@ -53,19 +66,6 @@
       "category": "Utilities & Tools",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
-    },
-    {
-      "name": "pldmgr",
-      "filename": "pldmgr_v0.6.4.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.4.elf",
-      "source": "https://github.com/itsPLK/pldmgr/releases",
-      "source_direct": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.4/pldmgr_v0.6.4.elf",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "last_update": "2026-11-28",
-      "version": "v0.6.4",
-      "category": "Utilities & Tools",
-      "checksum": "0d88b76560f14a704eac9bdd90d4cf73dd156e08e72a6ee6e15bb46d41f32528",
-      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346"
     },
     {
       "name": "zftpd",
