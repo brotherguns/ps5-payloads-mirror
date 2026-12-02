@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.0.16` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.16.elf) |
+| **ps5upload** | `v13.0.20` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-02` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.0.20.elf) |
 | **pldmgr** | `v0.6.5` | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-11-30` | [Source](https://github.com/itsPLK/pldmgr/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/pldmgr_v0.6.5.elf) |
 | **ps5-dump-forge** | `v0.6.1` | A toolkit for working with PS5 game dumps | `2026-11-29` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.6.1.elf) |
 | **PS5Save** | `v4` | USB save backup utility for jailbroken PS5’s | `2026-11-29` | [Source](https://github.com/heni0xyz/PS5Save/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/PS5Save_v4.elf) |
