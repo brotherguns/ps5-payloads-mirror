@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.40` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-17` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.40.elf) |
+| **ps5upload** | `v13.1.44` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-19` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.44.elf) |
 | **onionHEN** | `v1.0.0-beta9` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-17` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta9.elf) |
 | **ps5-web-file-manager** | `v1.17` | A file manager for PS5 with a web UI | `2026-12-16` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.17.elf) |
 | **ftpsrv** | `v0.23` | A simple FTP server that accepts connections on port 2121 | `2026-12-16` | [Source](https://github.com/ps5-payload-dev/ftpsrv/releases) | [Download](https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ftpsrv_v0.23.elf) |
