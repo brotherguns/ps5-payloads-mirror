@@ -1,29 +1,56 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v13.1.56.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.56.elf",
+    "filename": "ps5upload_v13.1.57.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.57.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
     "last_update": "2026-12-23",
-    "version": "v13.1.56",
+    "version": "v13.1.57",
     "category": "Networking & Servers",
-    "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
+    "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
   },
   {
     "name": "ps5-dump-forge",
-    "filename": "ps5-dump-forge_v0.7.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf",
+    "filename": "ps5-dump-forge_v0.7.2.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.2.elf",
     "source": "https://github.com/quer3q/ps5-dump-forge/releases",
-    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+    "source_direct": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
     "description": "A toolkit for working with PS5 game dumps",
-    "last_update": "2026-12-22",
-    "version": "v0.7.1",
+    "last_update": "2026-12-23",
+    "version": "v0.7.2",
     "category": "Utilities & Tools",
-    "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+    "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
     "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
+  },
+  {
+    "name": "ShadowMountPlus",
+    "filename": "ShadowMountPlus_1.17beta13b.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.17beta13b.elf",
+    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
+    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/ShadowMountPlus_1.17beta13b.zip",
+    "extract_file": "shadowmountplus.elf",
+    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+    "last_update": "2026-12-23",
+    "version": "1.17beta13b",
+    "category": "Utilities & Tools",
+    "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+    "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
+  },
+  {
+    "name": "WelcomeHubActivator",
+    "filename": "WelcomeHubActivator_v1.3.0.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.3.0.elf",
+    "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
+    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+    "description": "A PS5 ELF payload that enables the Welcome Hub.",
+    "last_update": "2026-12-23",
+    "version": "v1.3.0",
+    "category": "Utilities & Tools",
+    "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+    "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
   },
   {
     "name": "ps5-web-file-manager",
@@ -235,20 +262,6 @@
     "icon_key": "4d4df486b46aab47c53d2afe83c17e96d9b6e74edf6cf4d51f9528ae417d1c19"
   },
   {
-    "name": "ShadowMountPlus",
-    "filename": "ShadowMountPlus_1.7beta12.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ShadowMountPlus_1.7beta12.elf",
-    "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-    "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/ShadowMountPlus_1.7beta12.zip",
-    "extract_file": "shadowmountplus.elf",
-    "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
-    "last_update": "2026-11-08",
-    "version": "1.7beta12",
-    "category": "Utilities & Tools",
-    "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-    "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-  },
-  {
     "name": "CheatRunner",
     "filename": "CheatRunner_v0.18.1.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf",
@@ -260,19 +273,6 @@
     "category": "Utilities & Tools",
     "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
     "icon_key": "773bbf20ce184cad7fe08134e83220b8bc43079821c8f131df5c5d931a293219"
-  },
-  {
-    "name": "WelcomeHubActivator",
-    "filename": "WelcomeHubActivator_v1.2.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.2.0.elf",
-    "source": "https://github.com/ghost1372/WelcomeHubActivator/releases",
-    "source_direct": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
-    "description": "A PS5 ELF payload that enables the Welcome Hub.",
-    "last_update": "2026-10-23",
-    "version": "v1.2.0",
-    "category": "Utilities & Tools",
-    "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
-    "icon_key": "c056a87a3134ccd14cecb017514c0cfe39d75b66518bd1f22e4309f427ef6d8e"
   },
   {
     "name": "PKG-Manager",
