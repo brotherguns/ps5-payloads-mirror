@@ -1,16 +1,56 @@
 [
   {
     "name": "ps5upload",
-    "filename": "ps5upload_v14.0.18.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.18.elf",
+    "filename": "ps5upload_v14.0.21.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf",
     "source": "https://github.com/phantomptr/ps5upload/releases",
-    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
+    "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
     "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-    "last_update": "2026-12-30",
-    "version": "v14.0.18",
+    "last_update": "2026-12-31",
+    "version": "v14.0.21",
     "category": "Networking & Servers",
-    "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
+    "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
     "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
+  },
+  {
+    "name": "NeoEnabler",
+    "filename": "NeoEnabler_v0.9.1.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
+    "source": "https://github.com/gasb07/NeoEnabler/releases",
+    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
+    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
+    "last_update": "2026-12-30",
+    "version": "v0.9.1",
+    "category": "Utilities & Tools",
+    "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
+  },
+  {
+    "name": "zftpd",
+    "filename": "zftpd_v1.9.0.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.9.0.elf",
+    "source": "https://github.com/seregonwar/zftpd/releases",
+    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf",
+    "asset_pattern": "zhttp",
+    "description": "Zero-copy FTP/HTTP Server",
+    "last_update": "2026-12-30",
+    "version": "v1.9.0",
+    "category": "Networking & Servers",
+    "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7",
+    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
+  },
+  {
+    "name": "ps5-web-file-manager",
+    "filename": "ps5-web-file-manager_v1.19.elf",
+    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf",
+    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
+    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+    "description": "A file manager for PS5 with a web UI",
+    "last_update": "2026-12-30",
+    "version": "v1.19",
+    "category": "Utilities & Tools",
+    "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+    "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
     "name": "WebKit-Autoloader-Installer",
@@ -24,19 +64,6 @@
     "category": "Loaders",
     "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
     "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-  },
-  {
-    "name": "NeoEnabler",
-    "filename": "NeoEnabler_v0.9.0.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
-    "source": "https://github.com/gasb07/NeoEnabler/releases",
-    "source_direct": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
-    "description": "Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions",
-    "last_update": "2026-12-29",
-    "version": "v0.9.0",
-    "category": "Utilities & Tools",
-    "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-    "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d"
   },
   {
     "name": "onionHEN",
@@ -156,20 +183,6 @@
     "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261"
   },
   {
-    "name": "zftpd",
-    "filename": "zftpd_v1.8.1.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.8.1.elf",
-    "source": "https://github.com/seregonwar/zftpd/releases",
-    "source_direct": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
-    "asset_pattern": "zhttp",
-    "description": "Zero-copy FTP/HTTP Server",
-    "last_update": "2026-12-26",
-    "version": "v1.8.1",
-    "category": "Networking & Servers",
-    "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269",
-    "icon_key": "bd943d614d5d000c34a8bd4e1c00df0bbb9881907accaabe58aab384711abb6c"
-  },
-  {
     "name": "WelcomeHubActivator",
     "filename": "WelcomeHubActivator_v1.4.0.elf",
     "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/WelcomeHubActivator_v1.4.0.elf",
@@ -221,19 +234,6 @@
     "category": "Utilities & Tools",
     "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
     "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-  },
-  {
-    "name": "ps5-web-file-manager",
-    "filename": "ps5-web-file-manager_v1.18.elf",
-    "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf",
-    "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-    "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
-    "description": "A file manager for PS5 with a web UI",
-    "last_update": "2026-12-22",
-    "version": "v1.18",
-    "category": "Utilities & Tools",
-    "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-    "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
   },
   {
     "name": "ftpsrv-drakmor",
